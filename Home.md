@@ -1,6 +1,6 @@
 # Flykido's Ortho4XP
 
-Ortho4XP is a base mesh creation tool for the X-Plane flight simulator, written by _**Oscar Pilote**_
+Ortho4XP is a scenery generator for the X-Plane flight simulator, written by _**Oscar Pilote**_
 
 This repository holds my own version of his tool, where I intend to publish my contributions (and hopefully get them pulled upstream).
 
@@ -12,11 +12,13 @@ A few resources for the original Ortho4XP :
 
 If you want to talk with me about that, I often lurk on the forum and the discord community.
 
-My first intentions with this :
+I will of course add an history file to document my changes along the way : also have a look in the wiki and in the issues page.
+
+My first intentions with this repository :
 - minor code cleanup / refactoring
   - first based on pycharm buitin analyzer (pep8 checker, etc.)
   - then on external tools analysis : starting with quantifiedcode, but I'm not settled on a particular tool yet
-    => see the results here : https://www.quantifiedcode.com/app/project/gh:Flykido:Ortho4XP
+    => see the first results here : https://www.quantifiedcode.com/app/project/gh:Flykido:Ortho4XP
   - finally, maybe I'll refactor a bit more as I see fit.
     - config files and logging : use a more standard lib for that
 
