@@ -1,5 +1,7 @@
 Ortho4XP is a scenery generator for the X-Plane flight simulator, written by _**Oscar Pilote**_
 
+It is a really amazing tool and just like many others, I got addicted to it :)
+
 This repository holds my own version of his tool, where I intend to publish my contributions (and hopefully get them pulled upstream).
 
 A few resources for the original Ortho4XP :
