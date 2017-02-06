@@ -1,5 +1,3 @@
-# Flykido's Ortho4XP
-
 Ortho4XP is a scenery generator for the X-Plane flight simulator, written by _**Oscar Pilote**_
 
 This repository holds my own version of his tool, where I intend to publish my contributions (and hopefully get them pulled upstream).
