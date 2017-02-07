@@ -2,7 +2,11 @@ Ortho4XP is a scenery generator for the X-Plane flight simulator, written by _**
 
 It is a really amazing tool and just like many others, I got addicted to it :)
 
-This repository holds my own version of his tool, where I intend to publish my contributions (and hopefully get them pulled upstream).
+**Please be aware that THIS IS NOT THE OFFICIAL Ortho4XP**.
+
+This repository contains my own modifications to his tool, which I hope will one day be included in the official one.
+
+**It may or may not work** for you, as this is all a work in progress for now.
 
 A few resources for the original Ortho4XP :
 - Forum : http://forums.x-plane.org/index.php?/forums/forum/322-ortho4xp/
@@ -21,6 +25,8 @@ My first intentions with this repository :
     => see the first results here : https://www.quantifiedcode.com/app/project/gh:Flykido:Ortho4XP
   - finally, maybe I'll refactor a bit more as I see fit.
     - config files and logging : use a more standard lib for that
+
+- add some tests along the way
 
 - implement a few evolutions :
   - multiple layers of ZL around airports (already have a dirty patch for this, will make a cleaner one)
