@@ -1,5 +1,8 @@
 Here's the workflow I'll use in my repo, a slight variation of the one describe in the following article : http://nvie.com/posts/a-successful-git-branching-model/
 
+Shameless plug of the original workflow chart :
+![](http://nvie.com/img/git-model@2x.png)
+
 Granted, it's a bit of an old one, but it's still very sound.
 
 - "master" branch
@@ -33,6 +36,3 @@ Granted, it's a bit of an old one, but it's still very sound.
    - based on a particular master tag
    - between hotfixes and master in the schema
    - will receive all the hotfixes in place of master
-
-Shameless plug of the original workflow chart :
-![](http://nvie.com/img/git-model@2x.png)
